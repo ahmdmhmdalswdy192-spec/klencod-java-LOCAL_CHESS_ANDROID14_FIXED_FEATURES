@@ -1,0 +1,2 @@
+# klencod-java-LOCAL_CHESS_ANDROID14_FIXED_FEATURES
+Project created by KLENCOD IDE
